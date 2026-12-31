@@ -23,6 +23,18 @@ Somebody decides in half a second, on a phone, at the size of a stamp. So:
 
 What failed: many small things at once, everything glowing, a black silhouette with a white grin, a hunted animal that might only be startled, screenshots with menus.
 
+## First: the reference folder (always)
+Before the first thumbnail, prompt or concept, make a folder with many pictures of the **real game**. A picture generator that sees the real models draws this
+game; without them it draws any game.
+- `art/thumbnails/reference-pack/`, numbered folders: characters or creatures from four sides, their rare looks, bosses, action poses, everybody at true size next
+  to the player, tools and their skins, the player (outfits, poses, from behind), empty places in several lights, what the player sees in play, props, game screens, old thumbnails.
+- A wide mix beats every single model: something from each area and each kind, the rest on request.
+- One script makes it all again from the models the game uses **now**. Old previews lie.
+- Single pictures: plain gray behind, good light, 1920 x 1080, **no lettering**. Names only on one `_overview` sheet per folder, for choosing.
+- A `README.md` in it: how to use it, the look, the rules, what each folder is for.
+- Look at every sheet yourself: black parts (glow missing), missing faces (inside-out models), outdated models. No brands, nothing from other games.
+- New content in the game: run the script again, then make the thumbnails.
+
 ## Making them
 Three ways, best first for a small team:
 1. **References and a prompt, a picture generator makes it.** [references/prompts.md](references/prompts.md). Give clean pictures of the *real models*: one model per sheet, plain gray
